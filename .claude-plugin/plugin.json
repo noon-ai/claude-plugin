@@ -1,0 +1,23 @@
+{
+  "name": "noon",
+  "displayName": "Noon",
+  "version": "2.1.0",
+  "description": "Noon is AI sourcing software. Connects Claude to your Noon workspace.",
+  "author": {
+    "name": "Noon",
+    "email": "support@noon.ai",
+    "url": "https://www.noon.ai"
+  },
+  "homepage": "https://www.noon.ai",
+  "repository": "https://github.com/noon-ai/claude-plugin",
+  "documentationUrl": "https://github.com/noon-ai/claude-plugin#readme",
+  "license": "MIT",
+  "keywords": [
+    "sourcing",
+    "outreach"
+  ],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://www.noon.ai/contact",
+  "privacyPolicyUrl": "https://www.noon.ai/privacy",
+  "termsOfServiceUrl": "https://www.noon.ai/terms"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "noon",
+  "description": "Noon's plugins for Claude.",
+  "owner": {
+    "name": "Noon",
+    "email": "support@noon.ai"
+  },
+  "plugins": [
+    {
+      "name": "noon",
+      "source": "./",
+      "description": "Noon is AI sourcing software. Connects Claude to your Noon workspace."
+    }
+  ]
+}
